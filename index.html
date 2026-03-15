@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise from your girl!</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+.container{
+  background:rgba(255,255,255,0.1);
+  padding:25px 20px;
+  border-radius:20px;
+  width:100%;
+  max-width:350px;
+}
+
+h1{
+  color:#7fd7ff;
+  font-size:24px;
+  margin-bottom:15px;
+}
+
+p{
+  font-size:16px;
+  margin-bottom:20px;
+}
+
+button{
+  width:100%;
+  padding:15px;
+  font-size:18px;
+  background:#1e90ff;
+  border:none;
+  border-radius:30px;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:active{
+  transform:scale(0.95);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>💙 A Special Surprise 💙</h1>
+<p>Click the button if you really love Akshaya!❤️</p>
+<button onclick="openSurprise()">Open Surprise 🎁</button>
+</div>
+
+<script>
+function openSurprise(){
+  window.location.href="suprise.html";
+}
+</script>
+
+</body>
+</html>
